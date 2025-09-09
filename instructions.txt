@@ -1,0 +1,14 @@
+Run the following lines of code to run the demo:
+
+cd "/path/to/your/directory"
+g++ -o library_demo main.cpp
+./library_demo
+
+
+FILE STRUCTURE:
+main.cpp         - driver file with demo code
+book.cpp         - Book class with inventory management
+catalog.cpp      - Catalog system for book searches
+library.cpp      - Library management system
+transaction.cpp  - Transaction tracking
+user.cpp         - Subscriber and Staff inherit the user class
